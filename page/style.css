@@ -1,0 +1,38 @@
+input{
+    color: black;
+}
+
+main{
+    text-align: center;
+}
+
+form {
+    width: 400px;
+    margin: 0 auto;
+    font-family: 'Times New Roman', serif;
+    font-size: 15px;
+}
+
+form p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+form input[type="text"], 
+form input[type="email"],
+form input[type="password"],
+form input[type="checkbox"],
+form input[type="date"]{
+    margin-left: 10px;
+}
+
+form p {
+    justify-content: flex-end;
+    padding-right: 50px;
+}
+
+form input[type="submit"]{
+    text-align: center;
+}

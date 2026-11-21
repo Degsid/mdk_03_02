@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+}
+
+body { 
+    margin: 0;
+    padding: 20 px;
+    font-family: 'Times New Roman', serif;
+    font-size: 14px;
+    color: black;
+    background-color: aliceblue;
+}
+
+header, main, footer {
+    width: 90%;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.table{
+    width: 80%;
+}
+
+table {
+    width: 60%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+td {
+    border: 1px solid black;
+    padding: 8px;
+    vertical-align: top;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+}
+
+td img {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 0 0 10px 0;
+}
+
+td [colspan="2"] {
+    padding: 8px;
+}
+
+td [rowspan="2"] {
+    vertical-align: top;
+}
+
+.text {
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 15px;
+}
+
+.sub {
+    list-style-type: circle;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding-left: 60px;
+}
+
+.text, .sub {
+    margin-bottom: 5px;
+}
+
+footer {
+    margin-top: 10px;
+}
+
+nav li{
+    display: inline-block;
+}
+
+nav ul {
+    background: gray;
+    display: inline-block; /* задает как элемент будет на странице */
+    padding: 10px; /* внутренний отступ */
+    margin: 10px 0; /* внешний отступ */
+}
+
+nav a{
+    padding: 10px;
+    color: white;
+}

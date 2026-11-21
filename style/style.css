@@ -1,0 +1,109 @@
+.prew {
+    width: 500px;
+    height: 300px;
+}
+
+.new1 {
+    background: url("../img/kai.jpg");
+    background-size: cover;
+}
+
+.new2 {
+    background: url("../img/Spirit.jpg");
+    background-size: cover;
+}
+
+.navik{
+    width: 293px;
+    height: 295.6px;
+}
+
+.n1 {
+    background: url("../img/speed.jpg");
+    background-size: cover;
+}
+
+.n2 {
+    background: url("../img/read.jpg");
+    background-size: cover;
+}
+
+.n3 {
+    background: url("../img/music.jpg");
+    background-size: cover;
+}
+
+.cyrs{
+    width: 188.5px;
+    height: 256px;
+}
+
+.n4 {
+    background: url("../img/gram.jpg");
+    background-size: cover;
+}
+
+.n5 {
+    background: url("../img/gram1.jpg");
+    background-size: cover;
+}
+
+body{
+    background-color: lightgray;
+}
+
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+nav li{
+    display: inline-block;
+}
+
+nav ul {
+    background: gray;
+    padding: 10px; /* внутренний отступ */
+    margin: 10px 0; /* внешний отступ */
+}
+
+nav a{
+    padding: 10px;
+    color: white;
+}
+
+nav a:hover {
+    color:blueviolet; /* Меняется цвет текста при наведении */
+}
+
+.content {
+    display: flex; /* расположение на одном уровне */
+}
+
+main {
+    width: 70%;
+}
+
+aside {
+    width: 30%;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
