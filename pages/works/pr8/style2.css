@@ -56,7 +56,6 @@ nav a:hover {
 
 .container {
     width: 900px;
-    max-width: 95%;
     margin: 20px auto;
 }
 
@@ -69,11 +68,6 @@ nav a:hover {
 
 .card h2 {
     margin-top: 0;
-    color: #444;
-}
-
-.content {
-    overflow: auto;
 }
 
 .content img {
@@ -87,7 +81,7 @@ nav a:hover {
 
 .content p {
     text-align: justify;
-    line-height: 1.6;
+    line-height: 1.5;
 }
 
 .card a {
@@ -95,8 +89,4 @@ nav a:hover {
     text-align: right;
     margin-top: 15px;
     text-decoration: none;
-}
-
-.card a:hover {
-    text-decoration: underline;
 }
